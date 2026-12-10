@@ -22,7 +22,7 @@ A modern and user-friendly hotel booking mobile app UI/UX design created using F
 - Interactive prototype
 
 ## Prototype Link
-Add your Figma prototype link here.
+https://www.figma.com/proto/IFvLIzvl1Hv2ZOvKPqqGRh/Untitled?node-id=0-1&t=6ktI7GEXMwW5Es0B-1
 
 ## Developer
 Charuka Vimalarathna
